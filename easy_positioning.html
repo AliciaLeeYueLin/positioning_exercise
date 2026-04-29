@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            header{
+                position: fixed;
+                width: 100%;
+                top: 0;
+                left: 0;
+                background-color: rgb(59, 59, 59);
+                color: white;
+                padding: 20px ;
+                text-align: center;
+            }
+                .container{
+                    position: relative;
+                    background-color: rgb(209, 209, 209);
+                   width: 450px;
+                   height: 200px;
+                   text-align: left;
+                   border: 1px solid black;
+                }
+                .absolute-box{
+                    position: absolute;
+                    border: 1px solid black;
+                    left:285px;
+                    background-color: orange;
+                    color: white;
+                    height: 60px;
+                    width: 140px;
+                    text-align: center;
+                }
+                .content{
+                color: white;
+
+                width: 100%;
+
+
+                }
+                p{
+                 padding: 10px;
+                 background-color: rgb(89, 189, 255);
+                 border: 1px solid black;
+                }
+        </style>
+    </head>
+    <body>
+        <header>Fixed Position Header</header>
+        <div class="content">
+            <p>This is additional content to create scrolling.</p>
+            <p>This is additional content to create scrolling.</p>
+            <p>This is additional content to create scrolling.</p>
+            <p>This is additional content to create scrolling.</p>
+            <p>This is additional content to create scrolling.</p>
+            <p>This is additional content to create scrolling.</p>
+            <p>This is additional content to create scrolling.</p>
+            <p>This is additional content to create scrolling.</p>
+            <p>This is additional content to create scrolling.</p>
+            <p>This is additional content to create scrolling.</p>
+            <p>This is additional content to create scrolling.</p>
+            <p>This is additional content to create scrolling.</p>
+            <p>This is additional content to create scrolling.</p>
+            <p>This is additional content to create scrolling.</p>
+            <p>This is additional content to create scrolling.</p>
+            <p>This is additional content to create scrolling.</p>
+        </div>
+        <div class="container">
+            This is a relatively positioned container
+            <div class="absolute-box">This box is absolutely positioned</div>
+        </div>
+    </body>
+</html>
